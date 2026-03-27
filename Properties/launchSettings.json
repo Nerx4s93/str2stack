@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "str2stack": {
+      "commandName": "Project",
+      "commandLineArgs": "bin/sh"
+    }
+  }
+}
